@@ -10,3 +10,4 @@ Colourblind Testing for Images
 ![](https://github.com/iGEM-IISc/halocleen-wiki-test/blob/main/images/processed-78aa851c-8159-4437-8e70-e82c9d255690_mjDCm3SC.jpeg)
 ![](https://github.com/iGEM-IISc/halocleen-wiki-test/blob/main/images/processed-bfabee63-c675-4883-8904-e409e891b812_hSVo9BrF.jpeg)
 ![](https://github.com/iGEM-IISc/halocleen-wiki-test/blob/main/images/processed-f318d815-1590-480e-9f77-893c0b343ea2_nJO1JfDY.jpeg)
+![](https://github.com/iGEM-IISc/halocleen-wiki-test/blob/main/images/WhatsApp%20Image%202022-09-26%20at%2012.11.27%20AM.jpeg)
